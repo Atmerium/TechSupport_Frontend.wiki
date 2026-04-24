@@ -3,7 +3,7 @@
 <div align="center">
   <img width="250" height="250" alt="Logo" src="https://github.com/user-attachments/assets/5d268a39-8ece-4184-a64b-140b19c85703"/>
   
-  ### Interaktív útmutató a számítógépek világához
+  **Interaktív útmutató a számítógépek világához**
 </div>
 
 ## A projektről
