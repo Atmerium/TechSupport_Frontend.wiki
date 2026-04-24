@@ -1,0 +1,1 @@
+# Feljegyzett tesztek a TechSupport Frontend-jéhez
