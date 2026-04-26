@@ -32,10 +32,10 @@ A projekt célja egy olyan interaktív felület létrehozása, amely segítsége
 A fejlesztés során agilis módszertant alkalmaztunk, moduláris felépítéssel, amely lehetővé tette a frontend, backend és az adminisztrációs felület párhuzamos fejlesztését.
 ### 3.2 Támogató eszközök és módszerek
 * **GitHub:** Verziókezelés és központi kódtárolás.
-* **Discord:** Folyamatos csapatkommunikáció.
+* **Microsoft Teams:** Folyamatos csapatkommunikáció.
 ### 3.3 Csapattagok szerepei
-* **Frontend:** UI tervezés, React komponens-architektúra, állapotkezelés.
-* **Backend:** API tervezés, adatbázis migrációk, üzleti logika.
+* **Frontend:** UI tervezés, React komponens-architektúra.
+* **Backend:** API tervezés, adatbázis migrációk.
 * **Desktop:** Adminisztrációs kliens, adatszerkesztési funkciók.
 
 ## 4. Rendszerfelépítés
@@ -51,10 +51,7 @@ A projekt három különálló egységből áll, amelyek REST API-n keresztül k
 * .NET SDK a WPF alkalmazáshoz.
 * Futó adatbázis szerver (PostgreSQL vagy MySQL).
 ### 5.2 Lépésről lépésre útmutató
-1. Klónozd a kívánt repozitóriumot.
-2. Telepítsd a függőségeket a webes moduloknál: `npm install`.
-3. Állítsd be a környezeti változókat (pl. `.env` fájlban az adatbázis elérést).
-4. Indítsd el a fejlesztői környezetet: `npm run dev` (Frontend/Backend).
+* A TechSupport projekt mindegyik repo-jában megtalálható a hozzájuk tartózó részletes telepítési útmutató.
 
 ## 6. Használati útmutató
 ### 6.1 Felhasználói felület áttekintése
