@@ -55,29 +55,30 @@ A projekt három különálló egységből áll, amelyek REST API-n keresztül k
 
 ## 6. Használati útmutató
 ### 6.1 Felhasználói felület áttekintése
-Az alkalmazás kártya alapú elrendezést használ, ahol az alkatrészek képekkel és leírásokkal jelennek meg. A téma (sötét/világos) a fejlécben váltható.
+* **Fejléc és navigáció:** A weboldal tetején található állandó menüsor segítségével gyorsan és egyszerűen elérheted a rendszer összes fő oldalát.
+* **Témaváltás:** A kényelmesebb felhasználói élmény érdekében a felület támogatja a világos és sötét mód közötti váltást.
+
 ### 6.2 Fő funkciók használata
+* **Főoldal:** Olvasd el a weboldal célját bemutató üdvözlő szöveget, amely rövid tájékoztatást nyújt a Lexikon és a Gépösszeállítás funkcióiról, valamint a visszajelzések fontosságáról.
+* **Bejelentkezés és Regisztráció:** Hozz létre saját fiókot vagy lépj be a meglévőbe, hogy elmenthesd a számítógép-konfigurációidat és interakcióba léphess a közösséggel.
 * **Lexikon:** Böngéssz az alkatrészek között, vagy használj kulcsszavas keresést.
-* **Gépépítés:** Válaszd ki a felhasználási területet (Irodai/Gamer), majd finomítsd a választást a teljesítményszintekkel.
+* **Részletek (Márka információk) oldal:** A Lexikonból egy alkatrészre kattintva ezen az oldalon olvashatsz az adott kategóriához tartozó gyártókról (pl. Intel, AMD). Az oldal elmagyarázza a márkák elnevezési logikáját (pl. generációk) és a modellszámok utáni jelzések (mint a "K", "F", "X3D" vagy "G") pontos jelentését. A "Vissza a Lexikonhoz" gombbal bármikor könnyedén visszatérhetsz az előző oldalra.
+* **Gépösszeállítás és komment oldal:** Ezen a felületen interaktívan választhatsz felhasználási területet (Irodai / Otthoni vagy Gamer), majd ehhez mérten teljesítményszintet (Belépő szint, Középkategória, Prémium / High-End). A gombokra kattintva a rendszer megjeleníti egy ajánlott konfiguráció vázlatos leírását (javasolt CPU, RAM, tárhely, tápegység stb.). A megjelenő kártya alján található "Kommentek megtekintése" gombbal elolvashatod a többiek véleményét, bejelentkezve pedig te is leírhatod a sajátodat az adott vázlatról.
 * **Profil:** Módosítsd adataidat, adminisztrátorként pedig kezeld a regisztrált felhasználókat.
 
 ## 7. API dokumentáció
-### 7.1 Végpontok és metódusok
-* `GET /users`: Felhasználók listázása (Admin).
-* `PATCH /users/:id`: Adatok vagy szerepkörök (user/admin) módosítása.
-* `DELETE /users/:id`: Felhasználói fiók törlése.
-* `GET /parts`: Hardverek adatainak lekérése.
+* A TechSupport Backend repojában leírtak alapján indítsa el a backend-et és egy böngészőt nyitva írja be az alábbi linket (http://localhost:3000/api)
 
 ## 8. Adatbázis dokumentáció
 * **Adatbázis modell:** Prisma ORM-el kezelt relációs séma.
-* **Kapcsolatok:** Tartalmazza a felhasználókat, kategóriákat, alkatrészeket és a hozzájuk tartozó kommenteket.
+* **Kapcsolatok:** Tartalmazza a felhasználókat, alkatrészeket, alkatrész márkákat, összeállított gépeket és a hozzájuk tartozó kommenteket.
 
 ## 9. Tesztelés
-* **Unit tesztek:** Kritikus üzleti logikák és API végpontok ellenőrzése.
-* **Manuális teszt:** UI komponensek vizsgálata különböző böngészőkben, sötét mód vizuális ellenőrzése.
+* **Unit tesztek:** API végpontok ellenőrzése.
+* **Manuális teszt:** UI komponensek vizsgálata, sötét mód vizuális ellenőrzése.
 
 ## 10. Jövőbeli fejlesztési lehetőségek
-* **Funkcionális:** Mentett konfigurációk letöltése PDF formátumban.
+* **Funkcionális:** Saját konfigurációk feltöltése; Lexikon, vagy Gépösszeállítás elem helyben történő változtatás/törlése.
 * **Nem funkcionális:** Teljesítményoptimalizálás és további nyelvi támogatások.
 
 ## 11. Felhasznált források
