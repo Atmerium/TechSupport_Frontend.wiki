@@ -72,6 +72,8 @@ A projekt három különálló egységből áll, amelyek REST API-n keresztül k
 ## 8. Adatbázis dokumentáció
 * **Adatbázis modell:** Prisma ORM-el kezelt relációs séma.
 * **Kapcsolatok:** Tartalmazza a felhasználókat, alkatrészeket, alkatrész márkákat, összeállított gépeket és a hozzájuk tartozó kommenteket.
+* **Adatbázis kapcsolódási modell**
+<img width="800" height="650" alt="Képernyőkép 2026-04-27 145542" src="https://github.com/user-attachments/assets/b096b19d-0821-458f-afd6-f05180ab832b" />
 
 ## 9. Tesztelés
 * **Unit tesztek:** API végpontok ellenőrzése. Az alábbi [linken](https://github.com/Atmerium/TechSupport_Frontend/wiki/TechSupport-Backend-Tesztjei) megtekinthető a részletes tesztelés
