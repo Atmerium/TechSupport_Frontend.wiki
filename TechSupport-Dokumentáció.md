@@ -74,8 +74,8 @@ A projekt három különálló egységből áll, amelyek REST API-n keresztül k
 * **Kapcsolatok:** Tartalmazza a felhasználókat, alkatrészeket, alkatrész márkákat, összeállított gépeket és a hozzájuk tartozó kommenteket.
 
 ## 9. Tesztelés
-* **Unit tesztek:** API végpontok ellenőrzése. Az alábbi [linken](https://github.com/Atmerium/TechSupport_Frontend.wiki.git) megtekinthető a részletes tesztelés
-* **Manuális teszt:** UI komponensek vizsgálata, sötét mód vizuális ellenőrzése.
+* **Unit tesztek:** API végpontok ellenőrzése. Az alábbi [linken](https://github.com/Atmerium/TechSupport_Frontend/wiki/) megtekinthető a részletes tesztelés
+* **Manuális teszt:** UI komponensek vizsgálata, sötét mód vizuális ellenőrzése. A részletes manuális tesztelést a frontend-hez az alábbi [linken]() érheted el
 
 ## 10. Jövőbeli fejlesztési lehetőségek
 * **Funkcionális:** Saját konfigurációk feltöltése; Lexikon, vagy Gépösszeállítás elem helyben történő változtatás/törlése.
