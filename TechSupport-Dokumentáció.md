@@ -43,7 +43,7 @@ A projekt három különálló egységből áll, amelyek REST API-n keresztül k
 
 * **[Frontend (Web)](https://github.com/Atmerium/TechSupport_Frontend):** A felhasználói felület (Vite + React).
 * **[Backend (API)](https://github.com/Atmerium/TechSupport_Backend):** A központi üzleti logika és adatkezelés (NestJS + Prisma).
-* **[WPF Admin App](https://github.com/Kende28/TechSupport_AdminApp):** Asztali alkalmazás az adatok kezeléséhez (C#).
+* **[WPF Admin App](https://github.com/Kende28/TechSupport_AdminApp/releases/tag/v1.0.0):** Asztali alkalmazás az adatok kezeléséhez (C#).
 
 ## 5. Telepítési útmutató
 ### 5.1 Előfeltételek
